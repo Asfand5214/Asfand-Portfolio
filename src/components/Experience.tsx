@@ -20,6 +20,14 @@ const experiences = [
     current: true
   },
   {
+    title: "Data Scientist / Machine Learning Engineer",
+    company: "Freelance",
+    location: "Remote",
+    period: "September 2023 - August 2024",
+    type: "Internship",
+    current: false
+  },
+  {
     title: "Software Quality Assurance Intern",
     company: "Tanbits",
     location: "Lahore-Onsite",
